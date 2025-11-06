@@ -1,0 +1,8 @@
+{
+  "topo_order": [0],
+  "distances": [0],
+  "file": "graph_1.json",
+  "nodes": 6,
+  "edges": 6,
+  "scc_count": 1
+}
